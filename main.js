@@ -84,3 +84,13 @@ persons.age = 50;
 persons.city = "Volgograd";
 console.log(persons);
 person={name: "Stas"}
+
+console.log(typeof "текст");
+console.log(typeof 42);
+
+let numberX = null;
+console.log(numberX === null);
+
+let newPrice = 21;
+console.log(newPrice);
+console.log(typeof newPrice);
