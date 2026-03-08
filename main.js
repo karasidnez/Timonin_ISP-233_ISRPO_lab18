@@ -4,7 +4,7 @@ let isStudent = true;
 
 console.log("Name: ", name);
 console.log("Age: ", age);
-console.log("Is student: ", isStudent)
+console.log("Is student: ", isStudent);
 
 // let value = 10;
 // console.log(value);
@@ -19,8 +19,8 @@ console.log(`Привет, ${userName}!`);
 
 let price = 99.99;
 let temperature = -15;
-let infinity = 1/0;
-let notANumber = 0/0;
+let infinity = 1 / 0;
+let notANumber = 0 / 0;
 console.log(0.1 + 0.2);
 
 let bigNumber = 900710135413515n;
@@ -35,29 +35,29 @@ let userData = null;
 let id = Symbol("id");
 
 let person = {
-    name: "Станислав",
-    age: 30,
-    isStudent: false,
-    sayHello: function () {
-        console.log("Привет!");
-    },
+  name: "Станислав",
+  age: 30,
+  isStudent: false,
+  sayHello: function () {
+    console.log("Привет!");
+  },
 };
 
 console.log(person.name);
 
-let fruits = ["яблок","банан","апельсин"];
-let numbers = [1,2,3,4,5];
-let mixed = ["текст",42,true,null];
+let fruits = ["яблок", "банан", "апельсин"];
+let numbers = [1, 2, 3, 4, 5];
+let mixed = ["текст", 42, true, null];
 
-function sum(a, b){
-    return a + b;
+function sum(a, b) {
+  return a + b;
 }
 
-let multiply = function (x, y){
-    return x * y;
+let multiply = function (x, y) {
+  return x * y;
 };
 
-console.log(sum(5,3));
+console.log(sum(5, 3));
 
 let now = new Date();
 let birthday = new Date("1995-12-17");
@@ -65,25 +65,25 @@ let birthday = new Date("1995-12-17");
 let a = 10;
 let b = 3;
 
-console.log(a+b);
-console.log(a-b);
-console.log(a*b);
-console.log(a/b);
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
 
 console.log(10 + "5");
-console.log("10"-5);
+console.log("10" - 5);
 
-const numbersArray = [1,2,3];
+const numbersArray = [1, 2, 3];
 numbersArray[0] = 10;
 console.log(numbersArray);
-numbersArray = [5,6,7];
+numbersArray = [5, 6, 7];
 
-const persons ={name:"Denis", age: 18};
+const persons = { name: "Denis", age: 18 };
 
 persons.age = 50;
 persons.city = "Volgograd";
 console.log(persons);
-person={name: "Stas"}
+person = { name: "Stas" };
 
 console.log(typeof "текст");
 console.log(typeof 42);
@@ -100,7 +100,7 @@ let str = String(num);
 let str2 = num.toString();
 let str3 = "" + num;
 
-let strNum ="123";
+let strNum = "123";
 let int = Number(strNum);
 let int2 = parseInt("42.5");
 let float = parseFloat("3.14");
@@ -113,7 +113,26 @@ let bool4 = Boolean("");
 
 console.log("5" + 3);
 console.log("5" - 3);
-console.log("5"*"2");
+console.log("5" * "2");
 console.log(true + 1);
 console.log(false + 1);
 console.log(undefined + 1);
+
+console.log(5 == "5");
+console.log(5 === "5");
+console.log(0 == false);
+console.log(0 === false);
+console.log(null == undefined);
+console.log(null === undefined);
+
+let obj1 = { name: "John"};
+let obj2 = { name: "John"};
+
+console.log(obj1 == obj2);
+console.log(obj1 === obj2);
+
+let obj3 = obj1;
+console.log(obj1 === obj3);
+let arr1 = [1,2,3];
+let arr2 = [1,2,3];
+console.log(arr1 === arr2);
